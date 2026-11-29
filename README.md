@@ -78,6 +78,8 @@ Alle Vorlagen sind gegen ACMP 6.10 geprüft: Format, Kennwörter, interne Namen 
 
 ## Beitragen
 
+Hilft euch die Bibliothek, freuen wir uns über einen ⭐ oben rechts auf der Seite: So finden sie andere ACMP-Admins leichter. Noch mehr hilft uns eine kurze Rückmeldung als [Issue](https://github.com/Herzog-GmbH/acmp-ctl/issues): welche Vorlagen ihr nutzt und welche fehlen.
+
 Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Kurz: Command mit `acmp_cc_decode` auslesen, mit `tools/from-decode.mjs` umwandeln, die TODOs ausfüllen, `node tools/build.mjs --check` laufen lassen und einen Pull Request stellen.
 
 ## Hinweise
